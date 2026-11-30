@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "are-mo12i-mvp"
+version = "0.1.1"
+description = "Evidence-first MO-12I MVP foundation"
+requires-python = ">=3.10"
+
+[project.scripts]
+are-mo12i = "are_mo12i.cli:main"
+
+[tool.setuptools]
+packages = ["are_mo12i"]
